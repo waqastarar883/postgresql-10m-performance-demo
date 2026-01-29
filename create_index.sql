@@ -1,0 +1,1 @@
+CREATE INDEX idx_logs_brin_date ON app_logs USING BRIN(created_at);
